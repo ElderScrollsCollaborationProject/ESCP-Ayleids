@@ -17,7 +17,7 @@
         <canSiege>true</canSiege>
         <canStageAttacks>true</canStageAttacks>
         <leaderTitle>Sorcerer-King</leaderTitle>
-        <factionIconPath>World/WorldObjects/Expanding/Empire</factionIconPath>
+        <factionIconPath>World/WorldObjects/Expanding/ESCP_AyleidSettlement</factionIconPath>
         <techLevel>Medieval</techLevel>
         <fixedName>Ayleid Flower Kings</fixedName>
         <allowedCultures>
