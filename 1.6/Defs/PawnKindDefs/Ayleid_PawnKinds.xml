@@ -285,7 +285,7 @@
                 </spells>
                 <randomSpells>
                     <li>ESCP_Spell_Fireball</li>
-                    <li>ESCP_Spell_ConjureSpider</li>
+                    <li>ESCP_Spell_BoundBow</li>
                     <li>ESCP_Spell_Fear</li>
                     <li>ESCP_Spell_SoulTrap</li>
                     <li>ESCP_Spell_Paralyze</li>
